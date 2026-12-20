@@ -6,17 +6,17 @@ let currentPhoto = 0;
 
 let photos = [
     {
-        image: "photos/photo1.jpg",
+        image: "photo1.jpg",
         title: "Beautiful Memory ❤️",
         description: "A moment worth remembering."
     },
     {
-        image: "photos/photo2.jpg",
+        image: "photo2.jpg",
         title: "Another Special Moment ✨",
         description: "Some moments stay forever."
     },
     {
-        image: "photos/photo3.jpg",
+        image: "photo3.jpg",
         title: "A Lovely Memory 💕",
         description: "Every memory has its own magic."
     }
