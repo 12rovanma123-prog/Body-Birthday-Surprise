@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container" id="passwordScreen">
+
+    <h1>🔐 A Secret Surprise ❤️</h1>
+
+    <p>Enter the secret password to unlock your surprise!</p>
+
+    <input
+        type="password"
+        id="passwordInput"
+        placeholder="Enter Password"
+    >
+
+    <br><br>
+
+    <button onclick="checkPassword()">Unlock ❤️</button>
+
+    <p id="passwordError"></p>
+
+</div>
+
+    <!-- 1. Welcome Screen -->
+
+    <div class="container hidden" id="welcome">
+
+        <h1>✨ A Special Surprise ✨</h1>
+
+        <h2>HAPPY BIRTHDAY BODY ❤️</h2>
+
+        <p>
+            Today is all about you!
+            Are you ready for your surprise?
+        </p>
+
+        <button onclick="startSurprise()">
+            START THE SURPRISE 🎁
+        </button>
+
+    </div>
+
+
+    <!-- 2. Countdown -->
+
+    <div class="container hidden" id="countdown">
+
+    <h1 id="countNumber">3</h1>
+
+    <p id="countText">Get Ready! ❤️</p>
+
+</div>
+
+
+    <!-- 3. Birthday Screen -->
+
+    <div class="container hidden" id="birthday">
+
+        <h1>🎂 HAPPY BIRTHDAY 🎂</h1>
+
+        <h2>BODY ❤️</h2>
+
+        <p>
+            Today is your special day!
+            I hope your day is full of happiness.
+        </p>
+
+        <button onclick="showMessage()">
+            OPEN YOUR SECRET MESSAGE 💌
+        </button>
+
+    </div>
+
+
+    <!-- 4. Secret Message -->
+
+    <div class="container hidden" id="message">
+
+        <h1>💌 A Special Message 💌</h1>
+
+        <p>
+          عايزة أقولك إنك من أجمل الحاجات اللي حصلتلي
+وإن وجودك في حياتي فارق معايا أكتر ما تتخيل.
+ بحب تفاصيلك، كلامك، ضحكتك، وحتى أبسط الحاجات اللي بتعملها من غير ما تاخد بالك. 
+بحب إحساسي وأنا بتكلم معاك، وبحب إنك الشخص اللي مهما كان يومي صعب، مجرد كلامي معاه بيخليني أحسن.
+
+يمكن مش بعرف أعبّرلك كل مرة عن اللي جوايا، بس أنت غالي عندي أوي، ونفسي دايمًا أشوفك مبسوط وناجح ومرتاح.
+
+ وبجد بتمنى نفضل دايمًا سند لبعض، ونعيش ذكريات حلوة كتير سوا. بحبك أكتر من كل الكلام اللي ممكن أقولهولك. 
+
+بس كل اللي أعرفه إني مبسوطة إنك موجود في حياتي، وإن من بين كل الناس ربنا جمعني بيك. أتمنى السنة الجديدة من عمرك تكون مليانة فرحة ونجاح وراحة بال، وأشوفك دايمًا بتوصل لكل حاجة بتحلم بيها
+
+بحب تفاصيلك الصغيرة قبل الكبيرة، بحب كلامك وضحكتك وطريقتك، وبحب كل لحظة حلوة بتجمعني بيك.
+
+نفسي أفضل أشوفك مبسوط، وأكون من الناس اللي بتشاركك فرحتك ونجاحك، وأفضل أشجعك وأفكرك دايمًا إنك تستاهل كل حاجة حلوة في الدنيا.
+
+كل سنة وأنت حبيبي، وأقرب الناس لقلبي، وكل سنة وأنت أحلى صدفة وأجمل حكاية في حياتي.❣️🫂...
+        </p>
+
+        <h2>HAPPY BIRTHDAY! ❤️</h2>
+
+        <button onclick="showCake()">
+            THERE IS MORE! 🎂
+        </button>
+
+    </div>
+
+
+    <!-- 5. Birthday Cake -->
+
+    <div class="container hidden" id="cakeScreen">
+
+        <h1>🎂 Make A Wish! 🎂</h1>
+
+        <p>It's time to make your birthday wish!</p>
+
+        <div class="cake">
+
+            <div class="candles">
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+            </div>
+
+            <div class="cake-top"></div>
+
+            <div class="cake-bottom"></div>
+
+        </div>
+
+        <button id="blowButton" onclick="blowCandles()">
+            BLOW THE CANDLES 🕯️
+        </button>
+
+        <h2 id="wishMessage"></h2>
+
+    </div>
+
+
+    <!-- 6. Photo Gallery -->
+
+    <div class="container hidden" id="gallery">
+
+        <h1>📸 Your wonderful photos ❤️</h1>
+
+        <p>surprising</p>
+
+        <div class="photo-box">
+
+            <div id="photoPlaceholder">
+                📷
+                <p>Your beautiful memories will be here!</p>
+            </div>
+
+            <img
+                id="galleryImage"
+                alt="Birthday Memory"
+            >
+
+            <h2 id="photoTitle"></h2>
+
+            <p id="photoDescription"></p>
+
+        </div>
+
+        <div class="gallery-buttons">
+
+            <button onclick="previousPhoto()">
+                ❮ Previous
+            </button>
+
+            <button onclick="nextPhoto()">
+                Next ❯
+            </button>
+
+        </div>
+
+        <p id="photoCounter"></p>
+
+        <button onclick="finalSurprise()">
+            ONE MORE SURPRISE 🎁
+        </button>
+
+    </div>
+
+
+    <!-- 7. Final Surprise -->
+
+    <div class="container hidden" id="finalScreen">
+
+        <h1>🎉 THE FINAL SURPRISE 🎉</h1>
+
+        <h2>HAPPY BIRTHDAY BODY ❤️</h2>
+
+        <p>
+            I hope this little surprise made your day
+            more beautiful!
+        </p>
+
+        <h1>✨ بحبك ✨</h1>
+
+        <p>With lots of happiness ❤️</p>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
